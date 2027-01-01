@@ -1,0 +1,16 @@
+{
+  "name": "doodle-qr",
+  "owner": {
+    "name": "Husni Adil Makmur",
+    "url": "https://github.com/husniadil"
+  },
+  "description": "Doodle QR codes drawn by your agent.",
+  "plugins": [
+    {
+      "name": "doodle-qr",
+      "source": "./",
+      "description": "Makes hand-drawn doodle QR codes whose messy strokes are the QR data itself, for any link, theme or brand.",
+      "category": "design"
+    }
+  ]
+}

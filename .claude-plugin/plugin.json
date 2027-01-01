@@ -1,0 +1,21 @@
+{
+  "name": "doodle-qr",
+  "displayName": "Doodle QR",
+  "version": "0.1.0",
+  "description": "Makes hand-drawn doodle QR codes whose messy strokes are the QR data itself, for any link, theme or brand.",
+  "author": {
+    "name": "Husni Adil Makmur",
+    "url": "https://github.com/husniadil"
+  },
+  "homepage": "https://github.com/husniadil/doodle-qr",
+  "repository": "https://github.com/husniadil/doodle-qr",
+  "license": "MIT",
+  "keywords": [
+    "qr",
+    "qr-code",
+    "doodle",
+    "hand-drawn",
+    "art",
+    "svg"
+  ]
+}
